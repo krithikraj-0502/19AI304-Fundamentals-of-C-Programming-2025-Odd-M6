@@ -34,7 +34,7 @@ To develop a C program using the static storage class in a function with a param
   Stop
 # Program:
 # Output:
-# Result: 
+# Result:
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
 
